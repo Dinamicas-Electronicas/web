@@ -242,7 +242,7 @@ API Go :8080 ──► nginx :8888 ──► SPA React</code></pre>
       <li>El editor aprueba el contenido y genera las narraciones.</li>
       <li>Un administrador aprueba el audio montado; no existe ningún endpoint de publicación.</li>
     </ul>
-    <p class="text-muted">Voces: Chatterbox por defecto, la base en español, 256 hablantes del modelo, OpenVoice o un clon registrado con una muestra (solo administradores). Velocidad de 0,7x a 1,5x. En CPU la locución va a ~1,5x el tiempo real.</p>
+    <p class="text-muted">Voces: Chatterbox por defecto, la base en español, 256 hablantes del modelo, OpenVoice o un clon registrado con una muestra (solo administradores). Velocidad de 0,7x a 1,5x. En CPU la locución va a ~18,6x el tiempo real.</p>
   </div>
 </section>
 <section class="section section--tight">
@@ -275,12 +275,12 @@ API Go :8080 ──► nginx :8888 ──► SPA React</code></pre>
   <div class="container">
     <p class="section__eyebrow">Estado</p>
     <h2 class="section__title">Auditoría de una instancia de laboratorio</h2>
-    <p>La última auditoría publicada (12 de octubre de 2026) midió el sistema completo con todos los servicios healthy:</p>
+    <p>La última auditoría publicada (26 de octubre de 2026) midió el sistema completo con todos los servicios healthy:</p>
     <ul class="roadmap">
-      <li>1.284.617 noticias y 28.704 fuentes registradas.</li>
-      <li>195 países, 15 categorías y 194.324 traducciones.</li>
-      <li>375.120 co-ocurrencias de entidades precalculadas para el grafo.</li>
-      <li><code>/api/stats</code> en ~50 ms y el grafo de entidades en ~200 ms.</li>
+      <li>814.290 noticias y 28.250 fuentes activas de las 33.528 registradas.</li>
+      <li>26.524 traducciones completas de 453.724 en cola y 58.160 embeddings.</li>
+      <li>165.665 entidades, 330.282 relaciones y 36.675 pares de co-ocurrencia.</li>
+      <li>21.886 eventos agrupados; el corpus se truncó el 25 de octubre y conserva dos días de histórico.</li>
       <li>La edición Windows se instaló y verificó en una máquina virtual Windows 11 el 24 de noviembre de 2026: 12 servicios, <code>verify.ps1</code> correcto y <code>RSS2.exe --smoke-test</code> sin errores.</li>
       <li>CI en verde en la última ejecución de <code>master</code>: tests de Go con vet y gofmt, tests y build de React, y esquema init-db desde cero con control de deriva.</li>
     </ul>
@@ -288,7 +288,8 @@ API Go :8080 ──► nginx :8888 ──► SPA React</code></pre>
     <ul class="roadmap">
       <li>La licencia MIT cubre el código: los pesos de NLLB-200 son CC-BY-NC 4.0 y restringen el uso comercial.</li>
       <li>El backend tarda ~5 minutos en arrancar por los índices y estadísticas sobre tablas grandes.</li>
-      <li>El TTS en CPU va a ~1,5x el tiempo real; la cola es asíncrona.</li>
+      <li>El TTS en CPU va a ~18,6x el tiempo real; la cola es asíncrona.</li>
+      <li>Solo 26.524 de 814.290 noticias están traducidas (3,3 %); la cola de traducción es el cuello de botella.</li>
       <li>Sin demo pública ni releases etiquetadas: las cifras son de una instancia de laboratorio.</li>
       <li>Parte de las fechas del corpus está corrupta y hay pocas noticias recientes: la ventana de 24 h puede devolver vacío.</li>
     </ul>

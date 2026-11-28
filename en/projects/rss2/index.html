@@ -242,7 +242,7 @@ Go API :8080 ──► nginx :8888 ──► React SPA</code></pre>
       <li>The editor approves the content and generates the narrations.</li>
       <li>An administrator approves the assembled audio; there is no publication endpoint.</li>
     </ul>
-    <p class="text-muted">Voices: Chatterbox by default, the Spanish base voice, 256 model speakers, OpenVoice or a clone registered from a sample (administrators only). Speed from 0.7x to 1.5x. On CPU narration runs at ~1.5x real time.</p>
+    <p class="text-muted">Voices: Chatterbox by default, the Spanish base voice, 256 model speakers, OpenVoice or a clone registered from a sample (administrators only). Speed from 0.7x to 1.5x. On CPU narration runs at ~18.6x real time.</p>
   </div>
 </section>
 <section class="section section--tight">
@@ -275,12 +275,12 @@ Go API :8080 ──► nginx :8888 ──► React SPA</code></pre>
   <div class="container">
     <p class="section__eyebrow">Status</p>
     <h2 class="section__title">Audit of a lab instance</h2>
-    <p>The latest published audit (12 October 2026) measured the full system with every service healthy:</p>
+    <p>The latest published audit (26 October 2026) measured the full system with every service healthy:</p>
     <ul class="roadmap">
-      <li>1,284,617 news items and 28,704 registered sources.</li>
-      <li>195 countries, 15 categories and 194,324 translations.</li>
-      <li>375,120 entity co-occurrences precomputed for the graph.</li>
-      <li><code>/api/stats</code> in ~50 ms and the entity graph in ~200 ms.</li>
+      <li>814,290 news items and 28,250 active feeds out of 33,528 registered.</li>
+      <li>26,524 completed translations out of 453,724 queued, and 58,160 embeddings.</li>
+      <li>165,665 entities, 330,282 relations and 36,675 co-occurrence pairs.</li>
+      <li>21,886 grouped events; the corpus was truncated on 25 October and keeps two days of history.</li>
       <li>The Windows edition was installed and verified on a Windows 11 virtual machine on 24 November 2026: 12 services, <code>verify.ps1</code> clean and <code>RSS2.exe --smoke-test</code> returning 0.</li>
       <li>CI green on the latest <code>master</code> run: Go tests with vet and gofmt, React tests and build, and the init-db schema from scratch with drift checks.</li>
     </ul>
@@ -288,7 +288,8 @@ Go API :8080 ──► nginx :8888 ──► React SPA</code></pre>
     <ul class="roadmap">
       <li>The MIT licence covers the code: the NLLB-200 weights are CC-BY-NC 4.0 and restrict commercial use.</li>
       <li>The backend takes ~5 minutes to start because of indexes and statistics on large tables.</li>
-      <li>TTS on CPU runs at ~1.5x real time; the queue is asynchronous.</li>
+      <li>TTS on CPU runs at ~18.6x real time; the queue is asynchronous.</li>
+      <li>Only 26,524 of 814,290 news items are translated (3.3%); the translation queue is the bottleneck.</li>
       <li>No public demo and no tagged releases: the figures come from a lab instance.</li>
       <li>Part of the corpus has corrupt dates and few recent items: the 24 h window may return nothing.</li>
     </ul>

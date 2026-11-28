@@ -52,7 +52,7 @@ EN
 <p class="project-hero__tagline">Chat XMPP con zonas 3D persistentes</p><p class="hero__lead">Un cliente Android de mensajería XMPP en el que cada sala MUC conserva su propio espacio 3D: la misma identidad, los mismos mensajes y un lugar compartido con posiciones, asientos y mobiliario.</p>
     <div class="motion-message"><p class="hero__value">La conversación y el espacio son la misma sala: se entra a hablar y se comparte un lugar.</p></div>
     <ul class="project-meta">
-      <li><strong>Versión</strong> 0.54.1</li>
+      <li><strong>Versión</strong> 0.55.0</li>
       <li><strong>Plataforma</strong> Android 8.0+</li>
       <li><strong>Estado</strong> Laboratorio funcional</li>
       <li><strong>Idiomas</strong> ES / EN</li>
@@ -134,12 +134,12 @@ EN
       <li class="feature-card">
         <span class="feature-card__label">Iluminación</span>
         <h3>Luz conmutable</h3>
-        <p>81 luminarias repartidas por las 13 escenas, con encendido y apagado decidido en el servidor y aplicado en Godot.</p>
+        <p>51 luminarias repartidas por las 14 escenas, con encendido y apagado decidido en el servidor y aplicado en Godot.</p>
       </li>
       <li class="feature-card">
         <span class="feature-card__label">Assets</span>
         <h3>Catálogo descargable</h3>
-        <p>125 assets catalogados entre escenas, avatares y prefabs, con descarga bajo demanda, SHA-256 y caché en Android.</p>
+        <p>126 assets catalogados entre escenas, avatares y prefabs, con descarga bajo demanda, SHA-256 y caché en Android.</p>
       </li>
       <li class="feature-card">
         <span class="feature-card__label">Puente</span>
@@ -186,10 +186,11 @@ Godot      presentación, HUD y audio (sin estado autoritativo)</code></pre>
   <div class="container">
     <p class="section__eyebrow">Estado</p>
     <h2 class="section__title">Laboratorio funcional, no listo para Internet</h2>
-    <p>La versión <strong>0.54.1</strong> (versionCode 61) se verificó el 21 de noviembre de 2026 sobre el árbol del repositorio:</p>
+    <p>La versión <strong>0.55.0</strong> (versionCode 62) se verificó el 27 de noviembre de 2026 sobre el árbol del repositorio:</p>
     <ul class="roadmap">
-      <li>328/328 tests unitarios Android y 133/133 tests del servidor espacial con Redis y PostgreSQL de test.</li>
-      <li>13 escenas y 32 avatares con presupuestos validados; navegación 13/13 en el gate de assets.</li>
+      <li>343/343 tests unitarios Android y 137 tests del servidor espacial (4 omitidos) con Redis y PostgreSQL de test.</li>
+      <li>6/6 pruebas E2E del servidor contra el proceso real (AC-01, AC-05, AC-06 y AC-10).</li>
+      <li>14 escenas y 32 avatares con presupuestos validados; navegación 14/14 en el gate de assets.</li>
       <li>Seis contenedores de laboratorio en estado healthy: Prosody, Colyseus, Redis, PostgreSQL, subidas y proxy.</li>
     </ul>
     <h3>Límites conocidos</h3>
