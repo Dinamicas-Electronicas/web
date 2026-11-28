@@ -93,6 +93,17 @@
     }
   }
 
+  function prepareProjectWord() {
+    var intros = document.querySelectorAll(".project-intro");
+    Array.prototype.forEach.call(intros, function (intro) {
+      if (intro.getAttribute("data-word")) return;
+      var title = intro.querySelector(".project-hero__title");
+      if (title) {
+        intro.setAttribute("data-word", title.textContent.trim());
+      }
+    });
+  }
+
   function collectParallaxItems() {
     parallaxItems = Array.prototype.slice.call(document.querySelectorAll("[data-parallax]"));
   }
@@ -177,6 +188,7 @@
     motionPreference.addListener(onMotionPreferenceChange);
   }
 
+  prepareProjectWord();
   prepareTextLayers();
   collectParallaxItems();
   update();

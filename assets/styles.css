@@ -1266,45 +1266,101 @@ img.logo-wordmark__mark {
 }
 
 .scroll-scene__grid {
-  inset: -60% -20%;
+  inset: -65% -24%;
   background-image:
-    linear-gradient(to right, var(--color-border) 1px, transparent 1px),
-    linear-gradient(to bottom, var(--color-border) 1px, transparent 1px);
-  background-size: 72px 72px;
-  opacity: 0.26;
-  mask-image: radial-gradient(ellipse 75% 55% at 50% 0%, #000 0%, transparent 78%);
-  -webkit-mask-image: radial-gradient(ellipse 75% 55% at 50% 0%, #000 0%, transparent 78%);
+    linear-gradient(to right, color-mix(in srgb, var(--color-border) 82%, var(--color-accent)) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in srgb, var(--color-border) 82%, var(--color-accent)) 1px, transparent 1px);
+  background-size: 76px 76px;
+  opacity: 0.42;
+  mask-image: radial-gradient(ellipse 84% 64% at 50% 4%, #000 0%, transparent 82%);
+  -webkit-mask-image: radial-gradient(ellipse 84% 64% at 50% 4%, #000 0%, transparent 82%);
+}
+
+.scroll-scene__beam {
+  inset: -30% -12%;
+  background:
+    linear-gradient(115deg, transparent 18%, rgba(8, 126, 120, 0.16) 38%, rgba(14, 127, 191, 0.12) 52%, transparent 72%);
+  filter: blur(34px);
+  opacity: 0.9;
 }
 
 .scroll-scene__glow {
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(8, 126, 120, 0.22), transparent 68%);
-  filter: blur(42px);
+  background: radial-gradient(circle, rgba(8, 126, 120, 0.32), transparent 68%);
+  filter: blur(48px);
 }
 
 .scroll-scene__glow--a {
-  width: 42rem;
-  height: 42rem;
-  top: -14rem;
-  right: -12rem;
+  width: 46rem;
+  height: 46rem;
+  top: -16rem;
+  right: -14rem;
 }
 
 .scroll-scene__glow--b {
-  width: 36rem;
-  height: 36rem;
-  top: 48%;
-  left: -16rem;
-  background: radial-gradient(circle, rgba(14, 127, 191, 0.18), transparent 68%);
+  width: 40rem;
+  height: 40rem;
+  top: 44%;
+  left: -18rem;
+  background: radial-gradient(circle, rgba(14, 127, 191, 0.28), transparent 68%);
+}
+
+.scroll-scene__glow--c {
+  width: 38rem;
+  height: 38rem;
+  bottom: -14rem;
+  left: 32%;
+  background: radial-gradient(circle, rgba(23, 179, 170, 0.28), transparent 68%);
+}
+
+.scroll-scene__aurora {
+  inset: -45% -22%;
+  background: conic-gradient(
+    from 140deg at 56% 36%,
+    rgba(8, 126, 120, 0.18),
+    transparent 26%,
+    rgba(14, 127, 191, 0.14) 50%,
+    transparent 70%,
+    rgba(23, 179, 170, 0.16)
+  );
+  filter: blur(72px);
+  opacity: 0.8;
+  border-radius: 50%;
+}
+
+.scroll-scene__rings {
+  inset: -50% -30%;
+  background-image:
+    repeating-radial-gradient(circle at 50% 44%, transparent 0 108px, rgba(8, 126, 120, 0.2) 109px 110px, transparent 111px 228px),
+    repeating-radial-gradient(circle at 50% 44%, transparent 0 176px, rgba(14, 127, 191, 0.14) 177px 178px, transparent 179px 352px);
+  opacity: 0.55;
+  mask-image: radial-gradient(ellipse 68% 58% at 50% 44%, #000 8%, transparent 78%);
+  -webkit-mask-image: radial-gradient(ellipse 68% 58% at 50% 44%, #000 8%, transparent 78%);
 }
 
 .scroll-scene__nodes {
-  inset: -50% -18%;
+  inset: -55% -22%;
   background-image:
-    radial-gradient(circle, rgba(23, 179, 170, 0.4) 0 1.6px, transparent 2.1px),
-    radial-gradient(circle, rgba(14, 127, 191, 0.28) 0 1.1px, transparent 1.7px);
+    radial-gradient(circle, rgba(23, 179, 170, 0.55) 0 1.7px, transparent 2.2px),
+    radial-gradient(circle, rgba(14, 127, 191, 0.38) 0 1.2px, transparent 1.8px);
   background-size: 190px 190px, 130px 130px;
   background-position: 0 0, 55px 75px;
-  opacity: 0.55;
+  opacity: 0.72;
+}
+
+@media (max-width: 47.99rem) {
+  .scroll-scene__beam,
+  .scroll-scene__aurora {
+    display: none;
+  }
+
+  .scroll-scene__grid {
+    opacity: 0.34;
+  }
+
+  .scroll-scene__rings {
+    opacity: 0.38;
+  }
 }
 
 /* Marca de la portada ---------------------------------------------------- */
@@ -1959,7 +2015,38 @@ img.logo-wordmark__mark {
 .showcase__media .example-inner { display: grid; align-content: center; inset-inline: 10%; }
 .document-flow { display: grid; gap: .85rem; font-family: var(--font-mono); }
 .document-flow span { padding: .6rem 1rem; border-inline-start: 3px solid #7ce1c3; background: #213c43; }
-.project-intro { border-bottom: 1px solid var(--color-border); background: linear-gradient(115deg, color-mix(in srgb,var(--color-accent) 10%,var(--color-bg)), var(--color-bg) 68%); }
+.project-intro {
+  position: relative;
+  overflow: hidden;
+  border-bottom: 1px solid var(--color-border);
+  background: linear-gradient(115deg, color-mix(in srgb, var(--color-accent) 14%, transparent), transparent 68%);
+}
+
+.project-intro::after {
+  position: absolute;
+  top: 0.1em;
+  right: -0.06em;
+  z-index: 0;
+  content: attr(data-word);
+  color: color-mix(in srgb, var(--color-ink) 5%, transparent);
+  font-size: clamp(5rem, 14vw, 12rem);
+  font-weight: 800;
+  letter-spacing: -0.08em;
+  line-height: 0.78;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.project-intro > .container {
+  position: relative;
+  z-index: 1;
+}
+
+@media (max-width: 47.99rem) {
+  .project-intro::after {
+    display: none;
+  }
+}
 .project-intro .project-hero__brand { margin-block: .85rem; }
 .project-intro .hero__lead { max-width: 66ch; }
 .project-intro .motion-message { --travel: clamp(2.5rem, 7vw, 7rem); }
