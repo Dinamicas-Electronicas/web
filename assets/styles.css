@@ -2028,3 +2028,50 @@ img.logo-wordmark__mark {
 @media (prefers-reduced-motion: reduce) {
   .project-list .showcase__content { backdrop-filter: none; }
 }
+
+/* Logotipo de Expanse ---------------------------------------------------- */
+
+.project-hero__logo--expanse {
+  width: 8rem;
+  height: 8rem;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.project-card .project-hero__logo--expanse,
+.project-heading .project-hero__logo--expanse {
+  width: 5rem;
+  height: 5rem;
+}
+
+@media (max-width: 30rem) {
+  .project-hero__logo--expanse {
+    width: 6rem;
+    height: 6rem;
+  }
+
+  .project-card .project-hero__logo--expanse,
+  .project-heading .project-hero__logo--expanse {
+    width: 4.25rem;
+    height: 4.25rem;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .project-card .project-hero__logo--expanse,
+  .project-intro .project-hero__logo--expanse {
+    filter: invert(1);
+  }
+
+  .project-list .showcase .btn--ghost {
+    color: #14202b;
+    border-color: #bcc9c7;
+  }
+}
+
+/* Los capítulos del catálogo mantienen fondo claro en ambos temas. */
+.project-list .project-heading .showcase__name { color: #14202b; }
+.project-list .showcase__body p { color: #536273; }
