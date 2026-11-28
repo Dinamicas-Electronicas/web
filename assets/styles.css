@@ -566,7 +566,7 @@ img.logo-wordmark__mark {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
   gap: 1rem;
-  margin: 0;
+  margin: clamp(1.25rem, 3vw, 2rem) 0 0;
   padding: 0;
   list-style: none;
   counter-reset: stack;
@@ -1266,7 +1266,7 @@ img.logo-wordmark__mark {
 }
 
 .scroll-scene__grid {
-  inset: -35% -12%;
+  inset: -60% -20%;
   background-image:
     linear-gradient(to right, var(--color-border) 1px, transparent 1px),
     linear-gradient(to bottom, var(--color-border) 1px, transparent 1px);
@@ -1298,7 +1298,7 @@ img.logo-wordmark__mark {
 }
 
 .scroll-scene__nodes {
-  inset: -25% -10%;
+  inset: -50% -18%;
   background-image:
     radial-gradient(circle, rgba(23, 179, 170, 0.4) 0 1.6px, transparent 2.1px),
     radial-gradient(circle, rgba(14, 127, 191, 0.28) 0 1.1px, transparent 1.7px);
@@ -1862,7 +1862,7 @@ img.logo-wordmark__mark {
 
 /* Keep the message and its available travel together at every screen size. */
 .motion-message {
-  --travel: clamp(1.25rem, 5vw, 4.75rem);
+  --travel: clamp(1.75rem, 6vw, 6rem);
   padding-block: var(--travel);
 }
 @supports (animation-timeline: view()) {
@@ -1919,7 +1919,7 @@ img.logo-wordmark__mark {
 .projects-hero__title { max-width: 18ch; font-size: clamp(2.65rem, 6.8vw, 6rem); letter-spacing: -.055em; color: inherit; }
 .projects-hero .section__eyebrow { color: #8ce5cc; }
 .projects-hero__mission { color: #d3e3e5; }
-.projects-hero .motion-message { --travel: clamp(1.5rem, 5vw, 4rem); }
+.projects-hero .motion-message { --travel: clamp(2rem, 6vw, 5.5rem); }
 .project-jump { display: flex; gap: .5rem; flex-wrap: wrap; }
 .project-jump a { color: #eef8f6; padding: .55rem .95rem; border: 1px solid #668783; border-radius: 2rem; text-decoration: none; }
 .project-jump a:is(:hover,:focus-visible) { color: #102b35; background: #a6ecd9; }
@@ -1962,9 +1962,8 @@ img.logo-wordmark__mark {
 .project-intro { border-bottom: 1px solid var(--color-border); background: linear-gradient(115deg, color-mix(in srgb,var(--color-accent) 10%,var(--color-bg)), var(--color-bg) 68%); }
 .project-intro .project-hero__brand { margin-block: .85rem; }
 .project-intro .hero__lead { max-width: 66ch; }
-.project-intro .motion-message { --travel: clamp(2rem, 6vw, 6rem); }
+.project-intro .motion-message { --travel: clamp(2.5rem, 7vw, 7rem); }
 @media (prefers-reduced-motion: no-preference) {
-  .project-message .showcase__tagline { transform: translateY(var(--parallax, 0px)); }
   .showcase__media-inner { transform: translateY(var(--parallax, 0px)); }
 }
 @media (max-width: 59.99rem) {
@@ -2014,7 +2013,7 @@ img.logo-wordmark__mark {
 }
 .project-list .project-heading { padding-inline: .25rem; }
 .project-list .showcase__index { color: #315e59; }
-.project-message { padding-block: clamp(2rem, 5vw, 4.5rem); }
+.project-message { padding-block: clamp(2rem, 5vw, 4.5rem) clamp(3rem, 6vw, 5.5rem); }
 .project-message .showcase__tagline { font-size: clamp(1.55rem, 3.2vw, 2.7rem); }
 .project-list .showcase__media { box-shadow: 0 35px 75px -35px rgb(20 32 43 / 58%); }
 .project-list .kagorisu-showcase { background: #fff8ed; }
@@ -2075,3 +2074,33 @@ img.logo-wordmark__mark {
 /* Los capítulos del catálogo mantienen fondo claro en ambos temas. */
 .project-list .project-heading .showcase__name { color: #14202b; }
 .project-list .showcase__body p { color: #536273; }
+
+/* Capas de texto en scroll ---------------------------------------------- */
+
+.has-js .scroll-text {
+  opacity: 0;
+  translate: 0 clamp(0.75rem, 1.6vw, 1.35rem);
+  transition:
+    opacity 0.72s cubic-bezier(0.2, 0.7, 0.2, 1) var(--reveal-delay, 0ms),
+    translate 0.72s cubic-bezier(0.2, 0.7, 0.2, 1) var(--reveal-delay, 0ms);
+}
+
+.has-js .scroll-text.is-visible {
+  opacity: 1;
+  translate: 0 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .scroll-text {
+    transform: translate3d(0, var(--parallax, 0px), 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .has-js .scroll-text {
+    opacity: 1;
+    translate: none;
+    transform: none;
+    transition: none;
+  }
+}
