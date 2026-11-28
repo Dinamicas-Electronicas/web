@@ -60,19 +60,11 @@ EN
     <div class="project-list">
       <article class="showcase" id="expanse"><header class="project-heading"><p class="showcase__index">Infrastructure</p><div class="project-hero__brand"><img class="project-hero__logo project-hero__logo--expanse" src="/assets/expanse-logo-transparent.png" width="80" height="80" alt=""><h2 class="showcase__name">Expanse</h2></div><div class="project-message"><p class="showcase__tagline">Deploy infrastructure visually</p></div></header><figure data-parallax="1" class="showcase__media">
           <div class="showcase__media-inner">
-            <img src="/assets/expanse-demo.webp" alt="Expanse canvas with a WordPress and MariaDB stack deployed" width="1821" height="880" fetchpriority="high" decoding="async">
+            <img src="/assets/expanse-demo.webp" alt="Expanse canvas with several services deployed" width="1821" height="880" fetchpriority="high" decoding="async">
           </div>
-          <figcaption class="showcase__caption">The canvas and the running stack: connected services, status, metrics and logs.</figcaption>
-        </figure><div class="showcase__content"><div class="showcase__body"><p>Design the stack and deploy it, available on Windows.</p>
-            <p>Expanse is a self-hosted web application for designing, deploying and operating Docker Compose stacks without writing YAML by hand. Drag services onto the canvas, connect them, adjust ports, variables and resources, and the app validates conflicts, generates the Compose file and runs it against the host's Docker Engine.</p>
-            <p>The library brings together 142 templates across 14 categories, 25 complete stacks and high-availability variants with HAProxy, replicas and PgBouncer. The same panel shows metrics and logs, opens a terminal per container and shares read-only links with an expiry date.</p>
-          </div>
-          <ul class="showcase__features">
-            <li><strong>Visual canvas</strong><span>React Flow and ELK.js to order the architecture.</span></li>
-            <li><strong>Real Docker</strong><span>Validates ports and runs docker compose up on the host.</span></li>
-            <li><strong>Observability</strong><span>Live status, CPU, memory and logs.</span></li>
-            <li><strong>Security</strong><span>JWT, TOTP MFA, revocable sessions and auditing.</span></li>
-          </ul>
+          <figcaption class="showcase__caption">The canvas in motion: connected services, status, activity and logs.</figcaption>
+        </figure><div class="showcase__content"><div class="showcase__body"><p>Design your infrastructure like a blueprint: place each piece, see how it connects and set it in motion without losing sight of what is happening. A simpler way to understand and operate the services behind your projects.</p></div>
+          <ul class="showcase__features"><li><strong>Visual design</strong><span>Place, connect and organise every piece.</span></li><li><strong>Ready-made pieces</strong><span>Start with prepared services and sets.</span></li><li><strong>Launch</strong><span>Start and follow your infrastructure from one place.</span></li><li><strong>Control and trust</strong><span>Permissions, limits and continuity when needed.</span></li></ul>
           <p class="showcase__meta"><span class="chip chip--accent">Active development</span><span class="chip">MIT</span><span class="chip">v1.1.5</span></p>
           <div class="showcase__links">
             <a class="btn btn--primary" href="/en/projects/expanse/">Full project page</a>
@@ -80,16 +72,8 @@ EN
           </div>
         </div></article>
 
-      <article class="showcase" id="vuigram"><header class="project-heading"><p class="showcase__index">Commerce and communication</p><div class="project-hero__brand"><img class="project-hero__logo" src="/assets/kagorisu-logo.png" width="80" height="80" alt=""><h2 class="showcase__name">Kagorisu</h2></div><div class="project-message"><p class="showcase__tagline">Sell on Telegram. Keep your shop in order.</p></div></header><figure data-parallax="1" class="showcase__media kagorisu-showcase"><div class="showcase__media-inner"><img src="/assets/kagorisu-logo.png" alt="Kagorisu" width="480" height="480" loading="lazy"></div></figure><div class="showcase__content"><div class="showcase__body">
-            <p>When someone asks “Do you have this shirt in my size?”, share your catalogue right in the chat. Customers can see what’s available, choose their size and place an order.</p>
-            <p>See what they ordered, check how many items are left and email their invoice, all from one place.</p>
-          </div>
-          <ul class="showcase__features">
-            <li><strong>Payments</strong><span>Accept card or PayPal payments.</span></li>
-            <li><strong>Offers</strong><span>Share a discount code with returning customers.</span></li>
-            <li><strong>Stock</strong><span>Get an alert when an item is running low.</span></li>
-            <li><strong>Multiple shops</strong><span>Manage each shop separately from one account.</span></li>
-          </ul>
+      <article class="showcase" id="vuigram"><header class="project-heading"><p class="showcase__index">Commerce and communication</p><div class="project-hero__brand"><img class="project-hero__logo" src="/assets/kagorisu-logo.png" width="80" height="80" alt=""><h2 class="showcase__name">Kagorisu</h2></div><div class="project-message"><p class="showcase__tagline">Sell on Telegram. Keep your shop in order.</p></div></header><figure data-parallax="1" class="showcase__media kagorisu-showcase"><div class="showcase__media-inner"><img src="/assets/kagorisu-logo.png" alt="Kagorisu" width="480" height="480" loading="lazy"></div></figure><div class="showcase__content"><div class="showcase__body"><p>Create your shop, share your catalogue and receive orders inside the conversation. The storefront, payments and daily management in one place.</p></div>
+          <ul class="showcase__features"><li><strong>On Telegram</strong><span>Customers shop without leaving the chat.</span></li><li><strong>Payments</strong><span>Card, wallet or cash on delivery.</span></li><li><strong>Orders and stock</strong><span>Every order and every item under control.</span></li><li><strong>Invoices and growth</strong><span>Clear invoicing, offers and community.</span></li></ul>
           <p class="showcase__meta"><span class="chip chip--accent">In development</span></p>
           <div class="showcase__links">
             <a class="btn btn--primary" href="/en/projects/vuigram/">Explore Kagorisu</a>
@@ -108,47 +92,30 @@ EN
             <div class="mock-float mock-float--one">NLLB · ES</div>
             <div class="mock-float mock-float--two">pgvector</div>
           </div>
-        </div><div class="showcase__content"><div class="showcase__body"><p>Read RSS and Atom sources in Spanish, find related stories and save articles. Deploy the web stack or install it directly on Windows 11.</p>
-            <p>RSS2 gathers thousands of RSS and Atom feeds published by outlets around the world, keeps the original text and translates it into Spanish on your own machine with NLLB-200. It then extracts entities, computes embeddings and groups the news that tell the same story so you can compare them.</p>
-            <p>The idea is simple: if you only read what an algorithm picks for you, you end up living in an echo chamber. RSS2 goes to the source, shows who says what and leaves interpretation in your hands. Search combines semantic similarity with date, topic, country and category filters, and the optional voice bulletin turns a selection of stories into a newsreel with an editable script and two approvals.</p>
-            <p>It installs with Docker or as native Windows 11 services, with portable PostgreSQL and no Redis or nginx. The models work offline and your data never leaves your machine.</p>
-          </div>
-          <ul class="showcase__features">
-            <li><strong>Ingestion</strong><span>Go, every 15 minutes and without duplicates.</span></li>
-            <li><strong>Local translation</strong><span>NLLB-200 on CPU or GPU, no cloud.</span></li>
-            <li><strong>Semantic search</strong><span>pgvector, entities and combined filters.</span></li>
-            <li><strong>Docker or Windows 11</strong><span>Containers or native services.</span></li>
-          </ul>
-          <p class="showcase__meta"><span class="chip chip--accent">Active development</span><span class="chip">MIT (code)</span><span class="chip">Docker + Windows 11</span><span class="chip">PostgreSQL + pgvector</span></p>
+        </div><div class="showcase__content"><div class="showcase__body"><p>Bring together media from around the world, keep their words and compare what they say. Search, follow topics and listen to a summary made to measure.</p></div>
+          <ul class="showcase__features"><li><strong>Many sources</strong><span>One view for media from around the world.</span></li><li><strong>In your language</strong><span>Translate without sending your reading to third parties.</span></li><li><strong>Compare versions</strong><span>The same story from several angles.</span></li><li><strong>Search and listen</strong><span>Find by meaning and listen to your summary.</span></li></ul>
+          <p class="showcase__meta"><span class="chip chip--accent">Active development</span><span class="chip">MIT (code)</span><span class="chip">Web + desktop</span><span class="chip">Search and translation</span></p>
           <div class="showcase__links">
             <a class="btn btn--primary" href="/en/projects/rss2/">Full project page</a>
             <a class="btn btn--ghost" href="https://github.com/Dinamicas-Electronicas/rss2" target="_blank" rel="noopener noreferrer">Repository</a>
           </div>
         </div></article>
 
-      <article class="showcase" id="chatland"><header class="project-heading"><p class="showcase__index">Communication and spaces</p><div class="project-hero__brand"><img class="project-hero__logo" src="/assets/chatland-logo.webp" width="80" height="80" alt=""><h2 class="showcase__name">ChatLand</h2></div><div class="project-message"><p class="showcase__tagline">XMPP chat with persistent 3D zones</p></div></header><figure data-parallax="1" class="showcase__media">
+      <article class="showcase" id="chatland"><header class="project-heading"><p class="showcase__index">Communication and spaces</p><div class="project-hero__brand"><img class="project-hero__logo" src="/assets/chatland-logo.webp" width="80" height="80" alt=""><h2 class="showcase__name">ChatLand</h2></div><div class="project-message"><p class="showcase__tagline">Conversations with 3D spaces that stay</p></div></header><figure data-parallax="1" class="showcase__media">
           <div class="showcase__media-inner">
             <img src="/assets/chatland-sala.webp" alt="ChatLand 3D room on Android with avatars, room chat and controls" width="1600" height="720" decoding="async">
           </div>
           <figcaption class="showcase__caption">The conversation and the space are the same room: avatars, chat, voice and furniture.</figcaption>
-        </figure><div class="showcase__content"><div class="showcase__body">
-            <p>ChatLand is an Android XMPP messaging client in which every MUC room keeps its own 3D space. Identity, messages and the shared place live in the same room: positions, seats and furniture are decided on the server and represented in the app.</p>
-            <p>Prosody handles identity, membership and messages; Colyseus decides position, seats, objects and layout; Android provides the account, media, calls and notifications; Godot only presents the state and sends intentions. The app and the 3D process communicate through Binder via SpatialBridgeService.</p>
-          </div>
-          <ul class="showcase__features">
-            <li><strong>Persistent MUC rooms</strong><span>Identity and messages over XMPP.</span></li>
-            <li><strong>Authoritative 3D room</strong><span>Godot 4.7.2 and Colyseus in a separate process.</span></li>
-            <li><strong>Media</strong><span>Attachments, whiteboards, 1:1 voice and zone voice.</span></li>
-            <li><strong>Games</strong><span>Six turn-based games arbitrated in Lua.</span></li>
-          </ul>
-          <p class="showcase__meta"><span class="chip chip--accent">Functional lab</span><span class="chip">Android 8.0+</span><span class="chip">v0.55.0</span></p>
+        </figure><div class="showcase__content"><div class="showcase__body"><p>Step into a room, talk and share a space with other people. Every conversation has its own place, with avatars, voice and objects that stay.</p></div>
+          <ul class="showcase__features"><li><strong>Rooms with a place</strong><span>Every conversation has its own space.</span></li><li><strong>Voice and presence</strong><span>Talk and share the same atmosphere.</span></li><li><strong>Share</strong><span>Images, audio, documents and screen.</span></li><li><strong>Games and life</strong><span>Turn-based games and a world that grows.</span></li></ul>
+          <p class="showcase__meta"><span class="chip chip--accent">Functional lab</span><span class="chip">Android</span><span class="chip">v0.55.0</span></p>
           <div class="showcase__links">
             <a class="btn btn--primary" href="/en/projects/chatland/">Full project page</a>
             <a class="btn btn--ghost" href="/en/contribute/">Private repository · Contribute</a>
           </div>
         </div></article>
-<article class="showcase" id="ssh05"><header class="project-heading"><p class="showcase__index">Terminal and desktop</p><div class="project-hero__brand"><img class="project-hero__logo" src="/assets/ssh05-logo.svg" width="80" height="80" alt=""><h2 class="showcase__name">ssh05</h2></div><div class="project-message"><p class="showcase__tagline">Your servers in tabs. Your sessions within reach.</p></div></header><div data-parallax="1" class="showcase__media ssh05-example"><div class="showcase__media-inner example-inner"><div><p class="section__eyebrow">Usage example</p><p>List saved hosts</p><code>ssh05 --list-hosts</code><p>Open a connection</p><code>ssh05 my-server</code></div></div></div><div class="showcase__content"><div class="showcase__body"><p>When you manage several servers, getting back to work can mean looking up hostnames, reopening connections and finding the right terminal. ssh05 brings together the hosts in your OpenSSH configuration and lets you keep each task in its own tab.</p><p>Close the interface and come back to sessions that are still running. From the same workspace you can copy files, check a tunnel or find out why a host is unreachable.</p></div><ul class="showcase__features"><li><strong>Inventory</strong><span>Find the right host</span></li><li><strong>Sessions</strong><span>Return to a terminal</span></li><li><strong>Files</strong><span>Copy files with your existing account</span></li><li><strong>Connectivity</strong><span>Reach hosts through a gateway</span></li></ul><p class="showcase__meta"><span class="chip">v0.42.5</span><span class="chip">MIT</span></p><div class="showcase__links"><a class="btn btn--primary" href="/en/projects/ssh05/">Explore ssh05</a></div></div></article>
-<article class="showcase" id="aten-ia"><header class="project-heading"><p class="showcase__index">Local AI</p><div class="project-hero__brand"><span class="project-initial" aria-hidden="true">a</span><h2 class="showcase__name">aten-ia</h2></div><div class="project-message"><p class="showcase__tagline">Ask questions about your documents from the terminal</p></div></header><div data-parallax="1" class="showcase__media example-panel"><div class="showcase__media-inner example-inner"><div class="document-flow"><span>Your documents</span><span>Local search</span><span>Reply in the terminal</span></div></div></div><div class="showcase__content"><div class="showcase__body"><p>Run a language model on your CPU and search your own documents. Conversation memory persists between sessions.</p></div><ul class="showcase__features"><li><strong>GGUF models</strong><span>Run them on your CPU.</span></li><li><strong>Documents</strong><span>Import PDF, EPUB and Markdown.</span></li><li><strong>Memory</strong><span>Retrieve earlier conversations.</span></li><li><strong>Integration</strong><span>Connect other clients through an API.</span></li></ul><p class="showcase__meta"><span class="chip">Rust</span><span class="chip">Apache 2.0</span></p><div class="showcase__links"><a class="btn btn--primary" href="/en/projects/aten-ia/">Full project page</a></div></div></article>
+<article class="showcase" id="ssh05"><header class="project-heading"><p class="showcase__index">Terminal and desktop</p><div class="project-hero__brand"><img class="project-hero__logo" src="/assets/ssh05-logo.svg" width="80" height="80" alt=""><h2 class="showcase__name">ssh05</h2></div><div class="project-message"><p class="showcase__tagline">Your servers in tabs. Your sessions within reach.</p></div></header><div data-parallax="1" class="showcase__media ssh05-example"><div class="showcase__media-inner example-inner"><div><p class="section__eyebrow">Usage example</p><p>List saved hosts</p><code>ssh05 --list-hosts</code><p>Open a connection</p><code>ssh05 my-server</code></div></div></div><div class="showcase__content"><div class="showcase__body"><p>Bring your servers together and organise each task in its own tab. Your connections stay there when you close the interface.</p></div><ul class="showcase__features"><li><strong>Inventory</strong><span>Find every machine without searching blindly.</span></li><li><strong>Sessions</strong><span>Pick up your work where you left it.</span></li><li><strong>Files</strong><span>Move files over the open connection.</span></li><li><strong>Diagnostics</strong><span>Find the fault and share the report.</span></li></ul><p class="showcase__meta"><span class="chip">v0.42.5</span><span class="chip">MIT</span></p><div class="showcase__links"><a class="btn btn--primary" href="/en/projects/ssh05/">Explore ssh05</a></div></div></article>
+<article class="showcase" id="aten-ia"><header class="project-heading"><p class="showcase__index">Local AI</p><div class="project-hero__brand"><span class="project-initial" aria-hidden="true">a</span><h2 class="showcase__name">aten-ia</h2></div><div class="project-message"><p class="showcase__tagline">Ask questions about your documents from the terminal</p></div></header><div data-parallax="1" class="showcase__media example-panel"><div class="showcase__media-inner example-inner"><div class="document-flow"><span>Your documents</span><span>Local search</span><span>Reply in the terminal</span></div></div></div><div class="showcase__content"><div class="showcase__body"><p>Talk to an assistant that runs on your machine and remembers what you say and read. Your documents and conversations stay with you.</p></div><ul class="showcase__features"><li><strong>Offline</strong><span>Talk whenever you want, on your machine.</span></li><li><strong>Memory</strong><span>Pick up what you have discussed and learned.</span></li><li><strong>Documents</strong><span>Your reading and research in one place.</span></li><li><strong>Privacy</strong><span>Your data does not leave your machine.</span></li></ul><p class="showcase__meta"><span class="chip">Local</span><span class="chip">Apache 2.0</span></p><div class="showcase__links"><a class="btn btn--primary" href="/en/projects/aten-ia/">Full project page</a></div></div></article>
     </div>
   </div>
 
