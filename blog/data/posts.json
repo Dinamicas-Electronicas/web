@@ -1,5 +1,457 @@
 [
   {
+    "slug": "2026-11-30-ssh05",
+    "repo": "ssh05",
+    "repoName": "ssh05",
+    "repoUrl": "https://github.com/lordpietre/ssh05",
+    "projectPath": "/proyectos/ssh05/",
+    "projectPathEn": "/projects/ssh05/",
+    "date": "2026-11-30",
+    "from": "2026-10-31",
+    "to": "2026-11-30T17:37:44.723Z",
+    "hidden": 80,
+    "commits": [
+      {
+        "sha": "f054bca",
+        "date": "2026-11-26",
+        "type": "other",
+        "scope": null,
+        "subject": "Release 0.42.5: ratón al soltar, cierre de ayuda con clic y ruta remota /home",
+        "url": "https://github.com/lordpietre/ssh05/commit/f054bca94a45117cdb826c639d37c11c1ce98ef0"
+      },
+      {
+        "sha": "4927ea7",
+        "date": "2026-11-25",
+        "type": "other",
+        "scope": null,
+        "subject": "Release 0.42.4: SFTP/SCP con transporte ssh05 y reintento",
+        "url": "https://github.com/lordpietre/ssh05/commit/4927ea7a82940e99115eecb9380f8e446f026591"
+      },
+      {
+        "sha": "f51eb9f",
+        "date": "2026-11-25",
+        "type": "other",
+        "scope": null,
+        "subject": "Release 0.42.3: foco inicial en menú y restauración de foco",
+        "url": "https://github.com/lordpietre/ssh05/commit/f51eb9fcbf0c72d2b3126bf6be36b179f24fc01d"
+      },
+      {
+        "sha": "ff40821",
+        "date": "2026-11-25",
+        "type": "other",
+        "scope": null,
+        "subject": "Release 0.42.2: bienvenida extensa y menús sin «Acciones»",
+        "url": "https://github.com/lordpietre/ssh05/commit/ff40821daa8e1f3a7b1e3bd08fd85b41ad3824a9"
+      },
+      {
+        "sha": "6c456d3",
+        "date": "2026-11-25",
+        "type": "other",
+        "scope": null,
+        "subject": "Release 0.42.1: revisión de opciones y cancelación de Nmap",
+        "url": "https://github.com/lordpietre/ssh05/commit/6c456d326cee4dd41dfe7855873db96a5b9351b2"
+      },
+      {
+        "sha": "da40f5b",
+        "date": "2026-11-25",
+        "type": "other",
+        "scope": null,
+        "subject": "Release 0.42.0: Nmap embebido y escaneo de red local",
+        "url": "https://github.com/lordpietre/ssh05/commit/da40f5b96ec7229c530f07f3c3bbf08663e831d0"
+      },
+      {
+        "sha": "fd71907",
+        "date": "2026-11-25",
+        "type": "other",
+        "scope": null,
+        "subject": "Release 0.40.1: cierre idempotente, errores centrados y ratón estable",
+        "url": "https://github.com/lordpietre/ssh05/commit/fd719071655d64cf4c17962678b519e6433c0ff6"
+      },
+      {
+        "sha": "e693087",
+        "date": "2026-11-25",
+        "type": "other",
+        "scope": null,
+        "subject": "Release 0.40.0: host keys sin TTY, ventana SSH y ratón",
+        "url": "https://github.com/lordpietre/ssh05/commit/e693087161f23eea6d69319693828763ea22eb96"
+      },
+      {
+        "sha": "a437e79",
+        "date": "2026-11-23",
+        "type": "other",
+        "scope": null,
+        "subject": "Marcar el release 0.3.30 como publicado",
+        "url": "https://github.com/lordpietre/ssh05/commit/a437e79dd840b7c5f9e7f62d877ffa5e55f4d502"
+      },
+      {
+        "sha": "fd1d78a",
+        "date": "2026-11-23",
+        "type": "other",
+        "scope": null,
+        "subject": "Permitir renombrar el alias y editar en cualquier posicion",
+        "url": "https://github.com/lordpietre/ssh05/commit/fd1d78aa7eb8aa03245f08aa2a4a5c171af0bc5b"
+      },
+      {
+        "sha": "40a691d",
+        "date": "2026-11-23",
+        "type": "other",
+        "scope": null,
+        "subject": "Marcar el release 0.3.29 como publicado",
+        "url": "https://github.com/lordpietre/ssh05/commit/40a691d048c20df6390c343f75af5fbd38e4c615"
+      },
+      {
+        "sha": "72fc1a6",
+        "date": "2026-11-23",
+        "type": "other",
+        "scope": null,
+        "subject": "Normalizar alias, cursor parpadeante y acciones del host",
+        "url": "https://github.com/lordpietre/ssh05/commit/72fc1a62ff930965e691f2f7b8b42eea70a94eb7"
+      },
+      {
+        "sha": "7124a79",
+        "date": "2026-11-23",
+        "type": "other",
+        "scope": null,
+        "subject": "Marcar el release 0.3.28 como publicado",
+        "url": "https://github.com/lordpietre/ssh05/commit/7124a7919285c2a54f2ab38f0df3ce4ec5ffe9fd"
+      },
+      {
+        "sha": "7fd556b",
+        "date": "2026-11-23",
+        "type": "other",
+        "scope": null,
+        "subject": "Acceso al menu con flechas, agrupacion y comandos /",
+        "url": "https://github.com/lordpietre/ssh05/commit/7fd556bef7a5634d6e815e72be994926a4d5a966"
+      },
+      {
+        "sha": "c4e98a9",
+        "date": "2026-11-23",
+        "type": "other",
+        "scope": null,
+        "subject": "Actualizar el estado de integración a 0.3.27",
+        "url": "https://github.com/lordpietre/ssh05/commit/c4e98a917ae99f4ded361d754167cfce3baf2003"
+      },
+      {
+        "sha": "b5c6cd6",
+        "date": "2026-11-23",
+        "type": "other",
+        "scope": null,
+        "subject": "Marcar el release 0.3.27 como publicado",
+        "url": "https://github.com/lordpietre/ssh05/commit/b5c6cd60c1488451fd1ad64a87d3e9982b060031"
+      },
+      {
+        "sha": "6613937",
+        "date": "2026-11-23",
+        "type": "other",
+        "scope": null,
+        "subject": "Abrir la UI OpenTUI al ejecutar ssh05 sin argumentos",
+        "url": "https://github.com/lordpietre/ssh05/commit/6613937729ab993209100db117f0378f0a9e3308"
+      },
+      {
+        "sha": "eb6f2d0",
+        "date": "2026-11-23",
+        "type": "other",
+        "scope": null,
+        "subject": "Guardar la contrasena del alta de host codificada",
+        "url": "https://github.com/lordpietre/ssh05/commit/eb6f2d071e14c167b24f88e92de62bcb8182167f"
+      },
+      {
+        "sha": "f64656d",
+        "date": "2026-11-23",
+        "type": "other",
+        "scope": null,
+        "subject": "Marcar el release 0.3.25 como publicado",
+        "url": "https://github.com/lordpietre/ssh05/commit/f64656dd9093699c79cf2fd064c3da321d5024b6"
+      },
+      {
+        "sha": "e5cf3db",
+        "date": "2026-11-23",
+        "type": "other",
+        "scope": null,
+        "subject": "Permitir pegar texto en busqueda, formularios y terminal",
+        "url": "https://github.com/lordpietre/ssh05/commit/e5cf3dbb5250313c28d982bf80711aaa62084bc8"
+      },
+      {
+        "sha": "85b97ca",
+        "date": "2026-11-23",
+        "type": "other",
+        "scope": null,
+        "subject": "Marcar el release 0.3.24 como publicado",
+        "url": "https://github.com/lordpietre/ssh05/commit/85b97cae07bfe1708b6054ede3c81b42416731f9"
+      },
+      {
+        "sha": "ecab1db",
+        "date": "2026-11-23",
+        "type": "other",
+        "scope": null,
+        "subject": "Quitar j/k de la navegacion del TUI clasico",
+        "url": "https://github.com/lordpietre/ssh05/commit/ecab1db7d48f48c4df099ff6f601dd83401437f8"
+      },
+      {
+        "sha": "5863cd7",
+        "date": "2026-11-23",
+        "type": "other",
+        "scope": null,
+        "subject": "Marcar el release 0.3.23 como publicado",
+        "url": "https://github.com/lordpietre/ssh05/commit/5863cd791621b68cb43a4095e4d7e75ff0cf3eb3"
+      },
+      {
+        "sha": "ba7860b",
+        "date": "2026-11-23",
+        "type": "other",
+        "scope": null,
+        "subject": "Rellenar los overlays para que no se transparente el fondo",
+        "url": "https://github.com/lordpietre/ssh05/commit/ba7860ba0f9f664839e5565b9aa507cf7d7bf722"
+      },
+      {
+        "sha": "e91eb0c",
+        "date": "2026-11-23",
+        "type": "other",
+        "scope": null,
+        "subject": "Permitir navegar menus, submenus y formularios con flechas",
+        "url": "https://github.com/lordpietre/ssh05/commit/e91eb0c4062df656e804c8663ba5fd16b467813a"
+      },
+      {
+        "sha": "fe0d073",
+        "date": "2026-11-23",
+        "type": "other",
+        "scope": null,
+        "subject": "Marcar el release 0.3.21 como publicado",
+        "url": "https://github.com/lordpietre/ssh05/commit/fe0d073a5a9ca3857b13ab215c99e431d222479c"
+      },
+      {
+        "sha": "e3aec47",
+        "date": "2026-11-23",
+        "type": "other",
+        "scope": null,
+        "subject": "Corregir --docker en la unidad y guiar el estado vacío",
+        "url": "https://github.com/lordpietre/ssh05/commit/e3aec4708ec0f64d872006f68cb6ed10d2fe84cf"
+      },
+      {
+        "sha": "3c490c1",
+        "date": "2026-11-22",
+        "type": "other",
+        "scope": null,
+        "subject": "Evitar carrera en la prueba de salida acotada",
+        "url": "https://github.com/lordpietre/ssh05/commit/3c490c1cb87418c273cd018edfa882e99b2096dd"
+      },
+      {
+        "sha": "bfd0268",
+        "date": "2026-11-22",
+        "type": "other",
+        "scope": null,
+        "subject": "Marcar el release 0.3.20 como publicado",
+        "url": "https://github.com/lordpietre/ssh05/commit/bfd026871faecc951cb383b1c9ce03d98a5eab5b"
+      },
+      {
+        "sha": "c166d58",
+        "date": "2026-11-22",
+        "type": "other",
+        "scope": null,
+        "subject": "Empaquetar la UI y activar ssh05d por defecto en el .deb",
+        "url": "https://github.com/lordpietre/ssh05/commit/c166d58dc3078407954a56e123d9de70c5fa87e6"
+      },
+      {
+        "sha": "26939e8",
+        "date": "2026-11-22",
+        "type": "other",
+        "scope": null,
+        "subject": "Documentar la instalación desde el release 0.3.19",
+        "url": "https://github.com/lordpietre/ssh05/commit/26939e8e58529c17ced000cf819c6c632b4ff1d5"
+      },
+      {
+        "sha": "de08c11",
+        "date": "2026-11-22",
+        "type": "other",
+        "scope": null,
+        "subject": "Marcar el release 0.3.19 como publicado",
+        "url": "https://github.com/lordpietre/ssh05/commit/de08c113b14b58c63121e2a8150941464eff7dee"
+      },
+      {
+        "sha": "57a90e5",
+        "date": "2026-11-22",
+        "type": "other",
+        "scope": null,
+        "subject": "Integrar trzsz y Zmodem en las sesiones del supervisor",
+        "url": "https://github.com/lordpietre/ssh05/commit/57a90e5e06732679fa1043ff9a618de190b7e0f2"
+      },
+      {
+        "sha": "5a0d3a7",
+        "date": "2026-11-22",
+        "type": "other",
+        "scope": null,
+        "subject": "Precisar el contenido de los .deb publicados",
+        "url": "https://github.com/lordpietre/ssh05/commit/5a0d3a797220f0fc9004715fe89ce096722ccfde"
+      },
+      {
+        "sha": "d99ccdc",
+        "date": "2026-11-22",
+        "type": "other",
+        "scope": null,
+        "subject": "Reflejar los artefactos publicados del release 0.3.18",
+        "url": "https://github.com/lordpietre/ssh05/commit/d99ccdcebd2ae1f07d5caa2a27e1aa4e4ff9dac1"
+      },
+      {
+        "sha": "dfc78a2",
+        "date": "2026-11-22",
+        "type": "other",
+        "scope": null,
+        "subject": "Corregir permisos del workflow de release y metadatos GoReleaser",
+        "url": "https://github.com/lordpietre/ssh05/commit/dfc78a258938b3d8c5a57ba932db99512b32e03f"
+      },
+      {
+        "sha": "2bcfde9",
+        "date": "2026-11-22",
+        "type": "other",
+        "scope": null,
+        "subject": "Marcar el release 0.3.18 como publicado",
+        "url": "https://github.com/lordpietre/ssh05/commit/2bcfde9e70c7c34bd8944c803051f41d3bbd613e"
+      },
+      {
+        "sha": "0d1c679",
+        "date": "2026-11-22",
+        "type": "other",
+        "scope": null,
+        "subject": "Generar checksums de .deb con nombre relativo",
+        "url": "https://github.com/lordpietre/ssh05/commit/0d1c67983405cab740c18fdda6302328bb3d114d"
+      },
+      {
+        "sha": "66e12a1",
+        "date": "2026-11-22",
+        "type": "other",
+        "scope": null,
+        "subject": "Documentar artefactos y notas del release 0.3.18",
+        "url": "https://github.com/lordpietre/ssh05/commit/66e12a1b697e7842d34a9e705fac87d8a2350b53"
+      },
+      {
+        "sha": "c0aa511",
+        "date": "2026-11-22",
+        "type": "other",
+        "scope": null,
+        "subject": "Reunificar la identidad ssh05 y preparar 0.3.18",
+        "url": "https://github.com/lordpietre/ssh05/commit/c0aa511d37f78ee53666821353f23654910ef49d"
+      }
+    ]
+  },
+  {
+    "slug": "2026-11-30-aten-ia",
+    "repo": "aten-ia",
+    "repoName": "aten-ia",
+    "repoUrl": "https://github.com/lordpietre/aten-ia",
+    "projectPath": "/proyectos/aten-ia/",
+    "projectPathEn": "/projects/aten-ia/",
+    "date": "2026-11-30",
+    "from": "2026-10-31",
+    "to": "2026-11-30T17:37:44.723Z",
+    "hidden": 0,
+    "commits": [
+      {
+        "sha": "cf776b8",
+        "date": "2026-11-26",
+        "type": "docs",
+        "scope": null,
+        "subject": "configuración manual de OpenCode 2.4.2",
+        "url": "https://github.com/lordpietre/aten-ia/commit/cf776b837416888dff7e2d215779854538b6c81c"
+      },
+      {
+        "sha": "d023925",
+        "date": "2026-11-26",
+        "type": "feat",
+        "scope": "api",
+        "subject": "/token expone URL y token sin escribir configuraciones",
+        "url": "https://github.com/lordpietre/aten-ia/commit/d023925b10afabadc02c7da2e46f87c39926cf2c"
+      },
+      {
+        "sha": "bac4055",
+        "date": "2026-11-26",
+        "type": "feat",
+        "scope": "uninstall",
+        "subject": "desinstalación completa y postrm del paquete",
+        "url": "https://github.com/lordpietre/aten-ia/commit/bac40557ae5a46de033036c77fca96fadfc3cc9b"
+      },
+      {
+        "sha": "bebdbee",
+        "date": "2026-11-26",
+        "type": "feat",
+        "scope": "ui",
+        "subject": "interfaz en español y corrección de doble descarga",
+        "url": "https://github.com/lordpietre/aten-ia/commit/bebdbee326abcc21ae39a093766b5d68c5773ca3"
+      },
+      {
+        "sha": "8a960f8",
+        "date": "2026-11-25",
+        "type": "perf",
+        "scope": "api",
+        "subject": "límite de conexiones y progreso de /batch",
+        "url": "https://github.com/lordpietre/aten-ia/commit/8a960f883e0eb4e29245d8073b49a3644fbb2503"
+      },
+      {
+        "sha": "c51dcfc",
+        "date": "2026-11-25",
+        "type": "feat",
+        "scope": "api",
+        "subject": "parámetros de generación y usage real",
+        "url": "https://github.com/lordpietre/aten-ia/commit/c51dcfcf5f47f3c9fa893948df5acfc4d0d32d9f"
+      },
+      {
+        "sha": "52faaa2",
+        "date": "2026-11-25",
+        "type": "perf",
+        "scope": null,
+        "subject": "dedup O(1) e ingesta idempotente",
+        "url": "https://github.com/lordpietre/aten-ia/commit/52faaa2d7023c86230cc01dce72515a0249206e2"
+      },
+      {
+        "sha": "185ecb5",
+        "date": "2026-11-25",
+        "type": "fix",
+        "scope": null,
+        "subject": "unlearn durable, ingest ligero y pdf-extract 0.12",
+        "url": "https://github.com/lordpietre/aten-ia/commit/185ecb59d8d388c029c384b51177274ad95f1dec"
+      },
+      {
+        "sha": "2e7eb59",
+        "date": "2026-11-25",
+        "type": "docs",
+        "scope": null,
+        "subject": "registrar CI verde y criterio de aceptación",
+        "url": "https://github.com/lordpietre/aten-ia/commit/2e7eb59570bf4ffaee2942a4cf53308d7e7b2da5"
+      },
+      {
+        "sha": "80754c6",
+        "date": "2026-11-25",
+        "type": "fix",
+        "scope": "build",
+        "subject": "desactivar layout tests de bindgen para CI multi-distro",
+        "url": "https://github.com/lordpietre/aten-ia/commit/80754c6a0bdb3ea4fe26b4686f9c8dd3221311a3"
+      },
+      {
+        "sha": "c564bf0",
+        "date": "2026-11-25",
+        "type": "feat",
+        "scope": null,
+        "subject": "verificador --self-test, tests E2E y CI para releases",
+        "url": "https://github.com/lordpietre/aten-ia/commit/c564bf0cc3654afd5714a5127d5c16ca8a2e7b9f"
+      },
+      {
+        "sha": "503029d",
+        "date": "2026-11-25",
+        "type": "feat",
+        "scope": null,
+        "subject": "licencia, hardening de seguridad y mejoras de rendimiento",
+        "url": "https://github.com/lordpietre/aten-ia/commit/503029db2a76109b3e887f7167148ffa4b23fc51"
+      },
+      {
+        "sha": "bffae2e",
+        "date": "2026-11-24",
+        "type": "docs",
+        "scope": null,
+        "subject": "actualizar README, manual y wiki y eliminar planes obsoletos",
+        "url": "https://github.com/lordpietre/aten-ia/commit/bffae2e14b9a5d8615e29093f7fffed94dbd0f62"
+      }
+    ]
+  },
+  {
     "slug": "2026-11-23-expanse",
     "repo": "expanse",
     "repoName": "Expanse",
