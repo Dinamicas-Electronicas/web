@@ -1,5 +1,241 @@
 [
   {
+    "slug": "2026-12-07-rss2",
+    "repo": "rss2",
+    "repoName": "RSS2",
+    "repoUrl": "https://github.com/Dinamicas-Electronicas/rss2",
+    "projectPath": "/proyectos/rss2/",
+    "projectPathEn": "/projects/rss2/",
+    "date": "2026-12-07",
+    "from": "2026-11-23",
+    "to": "2026-12-07T17:44:04.755Z",
+    "hidden": 0,
+    "commits": [
+      {
+        "sha": "94a4d0a",
+        "date": "2026-12-06",
+        "type": "fix",
+        "scope": "translation",
+        "subject": "destrabar el progreso y limpiar la cola de jobs",
+        "url": "https://github.com/Dinamicas-Electronicas/rss2/commit/94a4d0a40a57248b2ee2f3c16729f873b0b0238e"
+      },
+      {
+        "sha": "35dd579",
+        "date": "2026-12-06",
+        "type": "feat",
+        "scope": "sdd12",
+        "subject": "cola de orquestacion, migraciones con checksum y cliente Windows",
+        "url": "https://github.com/Dinamicas-Electronicas/rss2/commit/35dd579c549a2f0cc090aaeae9b7e275d6b9e7ab"
+      }
+    ]
+  },
+  {
+    "slug": "2026-12-07-aten-ia",
+    "repo": "aten-ia",
+    "repoName": "aten-ia",
+    "repoUrl": "https://github.com/lordpietre/aten-ia",
+    "projectPath": "/proyectos/aten-ia/",
+    "projectPathEn": "/projects/aten-ia/",
+    "date": "2026-12-07",
+    "from": "2026-11-30",
+    "to": "2026-12-07T17:44:04.755Z",
+    "hidden": 0,
+    "commits": [
+      {
+        "sha": "2ef4f08",
+        "date": "2026-12-06",
+        "type": "feat",
+        "scope": "sdd",
+        "subject": "recortar razonamiento y añadir BOS para DeepSeek",
+        "url": "https://github.com/lordpietre/aten-ia/commit/2ef4f08286286fc5c17cb0608c1892e554791cb2"
+      },
+      {
+        "sha": "69debdd",
+        "date": "2026-12-06",
+        "type": "feat",
+        "scope": "sdd",
+        "subject": "verificar integridad de los 21 modelos locales",
+        "url": "https://github.com/lordpietre/aten-ia/commit/69debdd9c12660cb152d186299d85eecdc8ba955"
+      },
+      {
+        "sha": "7053624",
+        "date": "2026-12-06",
+        "type": "feat",
+        "scope": "sdd",
+        "subject": "documentar licencias de los 21 modelos",
+        "url": "https://github.com/lordpietre/aten-ia/commit/705362455d35d11adbea43c6f855b42d15499eb8"
+      },
+      {
+        "sha": "56924ab",
+        "date": "2026-12-06",
+        "type": "feat",
+        "scope": "sdd",
+        "subject": "plantillas manuales para DeepSeek y CodeLlama",
+        "url": "https://github.com/lordpietre/aten-ia/commit/56924ab9b1f57cf47b6b12b949d4ead88bc1459a"
+      },
+      {
+        "sha": "d0f89c1",
+        "date": "2026-12-06",
+        "type": "feat",
+        "scope": "sdd",
+        "subject": "completar la matriz T3 de los 21 modelos",
+        "url": "https://github.com/lordpietre/aten-ia/commit/d0f89c11db19adc9a0287475301f4dd29a281bea"
+      },
+      {
+        "sha": "6173f09",
+        "date": "2026-12-06",
+        "type": "feat",
+        "scope": "sdd",
+        "subject": "T3 de Mistral 7B y Qwen Coder 7B y EOG heurístico",
+        "url": "https://github.com/lordpietre/aten-ia/commit/6173f09c06e5437d2527e9080c8f1a32d7428786"
+      },
+      {
+        "sha": "92cf4bc",
+        "date": "2026-12-06",
+        "type": "feat",
+        "scope": "sdd",
+        "subject": "T3 de Qwen3 y MiniCPM y detección de marcadores",
+        "url": "https://github.com/lordpietre/aten-ia/commit/92cf4bcd6bffec3468b0541d3e5548367cac7a48"
+      },
+      {
+        "sha": "c9bc3af",
+        "date": "2026-12-06",
+        "type": "feat",
+        "scope": "sdd",
+        "subject": "T3 de Qwen Coder 1.5B, Qwen 3B y Phi-4 mini",
+        "url": "https://github.com/lordpietre/aten-ia/commit/c9bc3af96f1d24a8510d561286fc7b1cb4910af8"
+      },
+      {
+        "sha": "9118538",
+        "date": "2026-12-06",
+        "type": "feat",
+        "scope": "sdd",
+        "subject": "ampliar T3 a siete modelos y descarga verificada",
+        "url": "https://github.com/lordpietre/aten-ia/commit/9118538b88365cddbc2c5972515b23a2c099a137"
+      },
+      {
+        "sha": "2b5a546",
+        "date": "2026-12-06",
+        "type": "feat",
+        "scope": "sdd",
+        "subject": "T3 real, UTF-8 y T4 parcial CUDA",
+        "url": "https://github.com/lordpietre/aten-ia/commit/2b5a546c70d0b4b1b8dfe76f4785e9153056b9d9"
+      },
+      {
+        "sha": "a9660ca",
+        "date": "2026-12-06",
+        "type": "feat",
+        "scope": "sdd",
+        "subject": "detectar drift y exigir evidencia actual en release",
+        "url": "https://github.com/lordpietre/aten-ia/commit/a9660ca8ad87329487eec4ae2cdc5c4cffe6bb87"
+      },
+      {
+        "sha": "706554b",
+        "date": "2026-12-06",
+        "type": "feat",
+        "scope": "sdd",
+        "subject": "verificar catálogo HF y paquete instalado",
+        "url": "https://github.com/lordpietre/aten-ia/commit/706554bbfbd541ae2f56b97a7797f3ff37482427"
+      },
+      {
+        "sha": "bf6901a",
+        "date": "2026-12-06",
+        "type": "feat",
+        "scope": "sdd",
+        "subject": "integrar catálogo, evidencias y paquete JULIA",
+        "url": "https://github.com/lordpietre/aten-ia/commit/bf6901a1dfd28224c3baf5a3cbe52d3d24fb3eb0"
+      },
+      {
+        "sha": "d0d35cb",
+        "date": "2026-12-06",
+        "type": "fix",
+        "scope": "julia",
+        "subject": "extensión GNOME y CUDA como recomendados",
+        "url": "https://github.com/lordpietre/aten-ia/commit/d0d35cb721d49a92aa57b9fccfcc59c8e0396a6d"
+      },
+      {
+        "sha": "6790532",
+        "date": "2026-12-06",
+        "type": "docs",
+        "scope": "julia",
+        "subject": "instalación y ejecución en Docker",
+        "url": "https://github.com/lordpietre/aten-ia/commit/679053277db8d67c22418047d7b55366d55f6f5e"
+      },
+      {
+        "sha": "8e02d95",
+        "date": "2026-12-06",
+        "type": "docs",
+        "scope": "julia",
+        "subject": "producto único y dependencias del paquete",
+        "url": "https://github.com/lordpietre/aten-ia/commit/8e02d95c041c70e43e69c7e59705d08bf2057dc2"
+      },
+      {
+        "sha": "0783c0d",
+        "date": "2026-12-06",
+        "type": "feat",
+        "scope": "julia",
+        "subject": "consultas Git deterministas",
+        "url": "https://github.com/lordpietre/aten-ia/commit/0783c0d176b318a63ab9320d92aa4a2252083a75"
+      },
+      {
+        "sha": "048d9b7",
+        "date": "2026-12-06",
+        "type": "fix",
+        "scope": "julia",
+        "subject": "evitar espera interactiva de credenciales git",
+        "url": "https://github.com/lordpietre/aten-ia/commit/048d9b79f25120cf6e2d7c7abe8e64a82f48feb6"
+      },
+      {
+        "sha": "f92e55f",
+        "date": "2026-12-06",
+        "type": "feat",
+        "scope": "julia",
+        "subject": "git y descarga de scripts",
+        "url": "https://github.com/lordpietre/aten-ia/commit/f92e55fc6e4cabeebfd96991b37e58b2163296c9"
+      },
+      {
+        "sha": "8be4408",
+        "date": "2026-12-06",
+        "type": "feat",
+        "scope": "julia",
+        "subject": "selector de modelo y catálogo verificado",
+        "url": "https://github.com/lordpietre/aten-ia/commit/8be44089e222c1278431678b2ec7ba31a87f88c1"
+      },
+      {
+        "sha": "69d992f",
+        "date": "2026-12-06",
+        "type": "fix",
+        "scope": "julia",
+        "subject": "permitir metadatos de Cargo al empaquetar",
+        "url": "https://github.com/lordpietre/aten-ia/commit/69d992fc01411cb138347e3131ca9e6140b407f7"
+      },
+      {
+        "sha": "e76a40f",
+        "date": "2026-12-06",
+        "type": "feat",
+        "scope": "julia",
+        "subject": "mapas WebKit y correcciones de seguridad y robustez",
+        "url": "https://github.com/lordpietre/aten-ia/commit/e76a40f416f48123dcc2931c7bf8a60d61f3ee23"
+      },
+      {
+        "sha": "574e22a",
+        "date": "2026-12-06",
+        "type": "feat",
+        "scope": "julia",
+        "subject": "asistente local con voz, CUDA, conversaciones y herramientas",
+        "url": "https://github.com/lordpietre/aten-ia/commit/574e22a54f52ac08cafcc59350994d17821c55e9"
+      },
+      {
+        "sha": "717ed36",
+        "date": "2026-12-04",
+        "type": "fix",
+        "scope": "ci",
+        "subject": "restaurar auditoría y workflows; recuperar locks obsoletos",
+        "url": "https://github.com/lordpietre/aten-ia/commit/717ed3668393bd24ef111794f65f2643db32a915"
+      }
+    ]
+  },
+  {
     "slug": "2026-11-30-ssh05",
     "repo": "ssh05",
     "repoName": "ssh05",
