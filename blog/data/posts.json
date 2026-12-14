@@ -1,5 +1,75 @@
 [
   {
+    "slug": "2026-12-14-rss2",
+    "repo": "rss2",
+    "repoName": "RSS2",
+    "repoUrl": "https://github.com/Dinamicas-Electronicas/rss2",
+    "projectPath": "/proyectos/rss2/",
+    "projectPathEn": "/projects/rss2/",
+    "date": "2026-12-14",
+    "from": "2026-12-07",
+    "to": "2026-12-14T23:44:51.061Z",
+    "hidden": 0,
+    "commits": [
+      {
+        "sha": "0699959",
+        "date": "2026-12-10",
+        "type": "feat",
+        "scope": "share",
+        "subject": "Telegram con titular en negrita, fuente, país y fecha",
+        "url": "https://github.com/Dinamicas-Electronicas/rss2/commit/069995908cb5a565d3808689b9279c86553b41b5"
+      },
+      {
+        "sha": "39a1b85",
+        "date": "2026-12-10",
+        "type": "fix",
+        "scope": "ci",
+        "subject": "pgvector nativo y test de rutas compatible con Windows",
+        "url": "https://github.com/Dinamicas-Electronicas/rss2/commit/39a1b8599b5991a13e889d87ca992c2c1b1afed1"
+      },
+      {
+        "sha": "15c555e",
+        "date": "2026-12-10",
+        "type": "feat",
+        "scope": null,
+        "subject": "native-only runtime, i18n ES/EN, UI y optimizaciones",
+        "url": "https://github.com/Dinamicas-Electronicas/rss2/commit/15c555e1e299e208652237e88ba572e048d0514d"
+      },
+      {
+        "sha": "4406c50",
+        "date": "2026-12-09",
+        "type": "feat",
+        "scope": "linux",
+        "subject": "workers en tiempo real, mapa mundial, ficha de tienda y worker NVIDIA",
+        "url": "https://github.com/Dinamicas-Electronicas/rss2/commit/4406c503166d5e34ff099bd90af6e5303d02262e"
+      },
+      {
+        "sha": "4814a2a",
+        "date": "2026-12-09",
+        "type": "fix",
+        "scope": "windows",
+        "subject": "filtrar \\restrict del dump al aplicar el esquema",
+        "url": "https://github.com/Dinamicas-Electronicas/rss2/commit/4814a2a52ad96e3e76fc970366c0a580edfcb46b"
+      },
+      {
+        "sha": "f44522a",
+        "date": "2026-12-09",
+        "type": "fix",
+        "scope": "windows",
+        "subject": "resolver npm/go aunque PATH tenga varias copias",
+        "url": "https://github.com/Dinamicas-Electronicas/rss2/commit/f44522ae93042984916abce59e11b0cb3f3b249b"
+      },
+      {
+        "sha": "157d59d",
+        "date": "2026-12-09",
+        "type": "feat",
+        "scope": "linux",
+        "subject": "edición nativa .deb y documentación unificada",
+        "url": "https://github.com/Dinamicas-Electronicas/rss2/commit/157d59d68a026c02aeac39f727e2231513bd3732"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-07-rss2",
     "repo": "rss2",
     "repoName": "RSS2",
